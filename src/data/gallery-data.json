@@ -1,0 +1,81 @@
+[
+  {
+    "folder": "篮球",
+    "imageGroups": [
+      {
+        "width": 1706,
+        "height": 1279,
+        "images": [
+          {
+            "type": "image",
+            "path": "/gallery/篮球/01a9baea7973f8cc5877d7b829aab778.jpg",
+            "name": "01a9baea7973f8cc5877d7b829aab778"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/273de5e8a9e505d72bcc6e00fb2a44f7.jpg",
+            "name": "273de5e8a9e505d72bcc6e00fb2a44f7"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/2b2bbe795dd6e6a71b4ff3ca89e4eaf0.jpg",
+            "name": "2b2bbe795dd6e6a71b4ff3ca89e4eaf0"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/5d48bad77d4cd2f02c32599649e7aa82.jpg",
+            "name": "5d48bad77d4cd2f02c32599649e7aa82"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/6bba4c4ee8d634b21cd000ae33cb4f85.jpg",
+            "name": "6bba4c4ee8d634b21cd000ae33cb4f85"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/751ac0de284f1be7558c676080a41f23.jpg",
+            "name": "751ac0de284f1be7558c676080a41f23"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/9d898e60903205dd7933bff014922702.jpg",
+            "name": "9d898e60903205dd7933bff014922702"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/d5ee5ab21ab5c07c81c21c94a1e13660.jpg",
+            "name": "d5ee5ab21ab5c07c81c21c94a1e13660"
+          }
+        ]
+      },
+      {
+        "width": 2276,
+        "height": 1280,
+        "images": [
+          {
+            "type": "image",
+            "path": "/gallery/篮球/0237e2de601ac914facd6278fad51a61.jpg",
+            "name": "0237e2de601ac914facd6278fad51a61"
+          },
+          {
+            "type": "image",
+            "path": "/gallery/篮球/e6225b38ae46fd992538d80efb80711b.jpg",
+            "name": "e6225b38ae46fd992538d80efb80711b"
+          }
+        ]
+      },
+      {
+        "width": 1279,
+        "height": 1706,
+        "images": [
+          {
+            "type": "image",
+            "path": "/gallery/篮球/392c283d1c6be0189146750d79c59366.jpg",
+            "name": "392c283d1c6be0189146750d79c59366"
+          }
+        ]
+      }
+    ],
+    "videos": []
+  }
+]
